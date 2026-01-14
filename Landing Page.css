@@ -1,0 +1,141 @@
+.navbar {
+  top: 0;
+  position: -webkit-sticky;
+  position: fixed;
+  width: 100%;
+  overflow:hidden;
+  margin: 0;
+  padding: 10px;
+  z-index: 1;
+  -webkit-backdrop-filter: blur(15px);
+  -o-backdrop-filter: blur(15px);
+  -moz-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+}
+.navbar a {
+      display: flex;
+      float: left;
+      color: black;
+      text-align: center;
+      text-decoration: none;
+      padding: 15px 15px;
+      border-right: 3px solid black;
+      font-size: 20px;     
+}
+.navbar a.right{
+  float: right;
+}
+.navbar a:hover {
+  font-size: 22px;
+  background-color: white;
+  color: black;
+  transition: 1.5s;
+}
+.navbar a.active {
+  background-color: black;
+  color: white;
+}
+.navbar a.stubborn {
+  border-right:0px;
+  padding: 10px 10px;
+  display: flex;
+}
+@media screen and (max-width: 815px) {
+  .navbar{
+      display: block;
+  }
+  .navbar.open a{
+      display: block;
+  }
+  .navbar.open .nav-toggle{
+      display: block;
+  }
+  .navbar a {
+      display: none;
+  }
+  .navbar a.right{
+      display: flex;
+  }
+  button{
+      display: contents;
+      padding: 10px 10px;
+  }
+}
+.stubborn {
+  position: absolute;
+  border: 0px;
+  background: none;
+  cursor: pointer;
+  padding: 10px 10px;
+  display:contents;
+}
+body{
+    background-image: url('Landing\ Page.png');
+    font-family: "Shadows Into Light", monospace;
+    background-repeat: no-repeat;
+    background-attachment: scroll;
+    background-size: cover;
+}
+img{
+  width: 140px; 
+height: 70px;
+  border-radius: 10px 10px 10px 10px;
+}
+p{
+    font-size: 50px;
+    font-family: "Candara", monospace;
+    color: black;
+    text-align: center;
+    font-weight: 450;
+}
+.main{
+    font-size: 50px;
+    text-align: center;
+    color: black;
+    font-family: "Syncopate", monospace;
+    font-weight: 900;
+}
+.link{
+    text-align: center;
+}
+.content{
+    padding-top: 150px;
+}
+.button {
+    border-radius: 10px;
+    background-color: white;
+    border: 3px solid black;
+    text-align: center;
+    font-size: 28px;
+    padding: 20px;
+    width: 350px;
+    transition: all 0.5s;
+    cursor: pointer;
+    font-family: "Shadows Into Light", monospace;
+  }
+  
+  .button span {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: 0.5s;
+    color: black;
+  }
+  
+  .button span:after {
+    content: '\00bb';
+    position: absolute;
+    opacity: 0;
+    top: 0;
+    right: -20px;
+    transition: 0.5s;
+  }
+  
+  .button:hover span {
+    padding-right: 25px;
+  }
+  
+  .button:hover span:after {
+    opacity: 1;
+    right: 0;
+  }

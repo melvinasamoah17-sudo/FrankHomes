@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+    <meta charset = "UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel = "stylesheet" href = "Contact Us Style.css">
+    <link rel = "stylesheet" href = "Animate.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Shadows+Into+Light&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+        <link rel = "icon" href = "/Users/longm/Desktop/Website/Logo.png" type = "image/x-icon"/>
+    <link rel = "stylesheet" href = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel = "stylesheet" href = "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/css/intlTelInput.min.css">
+    <script src = "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/intlTelInput.min.js"></script>
+    <title> Get In Touch - LV Homes </title>
+</head>
+    <body style = "color: black;">
+        <div id = "navbar" class = "navbar animate__animated animate__fadeInDown">
+            <a href = "Landing Page.html" class="right"><img src = "Logo.png" alt = "Company Logo"></a>
+            <a href = "index.html"> Home </a>
+            <a href = "Contact Us.html" class = "active"> Get In Touch </a>
+            <a href = "About Us.html"> About Us </a>
+            <a href = "Media.html"> Media </a>
+            <button id = "hamburger-toggle" class = "stubborn"> <svg xmlns="http://www.w3.org/2000/svg" class="icon icon-tabler icon-tabler-align-center" width="44" height="44" viewBox="0 0 24 24" stroke-width="1.5" stroke="#2c3e50" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <path stroke="none" d="M0 0h24v24H0z" fill="none"/>
+                <path d="M4 6l16 0" />
+                <path d="M8 12l8 0" />
+                <path d="M6 18l12 0" />
+              </svg> </button> 
+    </div>
+        <div class = "content">
+        <p class = "main animate__animated animate__fadeInUp"> Get in touch with us! </h1>
+        <p class = "animate__animated animate__fadeInUp">Hey there! We're delighted to hear from you. Whether you have a question, suggestion, or simply want to say hello, we're here to assist you. We genuinely appreciate your feedback as we strive to provide exceptional service. You can reach out to us using the various social media platforms we are proud to be on!</p>
+        <fieldset class = "animate__animated animate__fadeInUp">
+        <legend class = "animate__animated animate__fadeInUp"> OUR SOCIALS </legend>
+        <div class = " socials" style = "font-family: Syncopate, monospace;">
+            <a href = "https://wa.me/233257830019" class = "fa fa-whatsapp" target="_blank"></a>
+            <a href = "https://wa.me/233257830019" target="_blank">WHATSAPP</a>
+            <a href = "mailto:obengfranknana0560@gmail.com" class = "fa fa-google"></a>
+            <a href = "mailto:obengfranknana0560@gmail.com">GOOGLE MAIL</a>
+            <a href = "https://snapchat.com/t/9SGlhxDW" class = "fa fa-snapchat-ghost" target="_blank"></a>
+            <a href = "https://snapchat.com/t/9SGlhxDW" target="_blank">SNAPCHAT</a>
+            <a href = "tel:+233 25 783 0019" class = "fa fa-phone"></a>
+            <a href = "tel:+233 25 783 0019">Company Phone</a>
+        </div>
+        </fieldset>
+        <hr class = "animate__animated animate__fadeInUp"/>
+        <fieldset class = "animate__animated animate__fadeInUp">
+        <legend class = "animate__animated animate__fadeInUp"> OR </legend>
+        <p class = "animate__animated animate__fadeInUp"> You can also send us a post mail via: </p>
+        <pre class = "animate__animated animate__fadeInUp">
+        LV Homes
+        P.O Box C.O 5525
+        Tema
+        Ghana
+        </pre>
+        </fieldset>
+        <hr class = "animate__animated animate__fadeInUp"/>
+        <fieldset class = "animate__animated animate__fadeInUp">
+            <legend class = "animate__animated animate__fadeInUp"> LEAVE US A MESSAGE </legend>
+            <form oninput = "process(event)" action = "#" method = "get" target = "_self" class = "animate__animated animate__fadeInUp">
+                <label for = "name"> NAME </label><br>
+                <input type = "text" id = "name" name = "name" required placeholder = "e.g.  Arthur Doe"></input><br><br>
+                <label for = "email"> EMAIL ADDRESS </label><br>
+                <input type = "email" id = "email" name = "email" required placeholder = "e.g.  someone@example.com"></input><br><br>
+                <label for = "number"> PHONE NUMBER </label><br>
+                <input required type = "tel" id = "phone" name = "phone"></input>
+                <div class="alert alert-info" style="display: none"></div>
+                <div class="alert alert-error" style="display: none"></div><br><br>
+                <label for = "name"> MESSAGE </label><br>
+                <textarea required name = "message" rows = "10" cols = "60" placeholder = "Type your message here"></textarea><br>
+                <input type = "submit" value = "Submit"></input>
+            </form>
+            <script>
+                const input = document.querySelector('input[name="name"]');
+            
+                input.addEventListener('invalid', function (event) {
+                  if (event.target.validity.valueMissing) {
+                    event.target.setCustomValidity('Please tell us how we should address you.');
+                  }
+                })
+            
+                input.addEventListener('change', function (event) {
+                  event.target.setCustomValidity('');
+                })
+              </script>
+        </fieldset>
+    </div>
+    </body>
+    <script>
+        const phoneInputField = document.querySelector("#phone");
+        const phoneInput = window.intlTelInput(phoneInputField, {
+            utilsScript:
+            "https://cdnjs.cloudflare.com/ajax/libs/intl-tel-input/17.0.8/js/utils.js"
+        });
+        const info = document.querySelector(".alert-info");
+        const error = document.querySelector(".alert-error");
+
+        function process(event) {
+        event.preventDefault();
+
+        const phoneNumber = phoneInput.getNumber();
+
+        info.style.display = "none";
+        error.style.display = "none";
+
+        if (phoneInput.isValidNumber()) {
+      info.style.display = "";
+      info.innerHTML = `Valid phone number`;
+        } else {
+        error.style.display = "";
+        error.innerHTML = `Invalid phone number`;
+    }
+    }
+    </script>
+    <script src = "Navigation Bar.js"></script>
+    <footer class = "animate__animated animate__fadeInUp">
+        <pre> © 2026  All rights reserved.</pre>
+    </footer>
+</html>

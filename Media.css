@@ -1,0 +1,115 @@
+.navbar {
+    top: 0;
+    position: -webkit-sticky;
+    position: fixed;
+    width: 100%;
+    overflow:hidden;
+    margin: 0;
+    padding: 10px;
+    z-index: 1;
+    -webkit-backdrop-filter: blur(15px);
+    -o-backdrop-filter: blur(15px);
+    -moz-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+  }
+  .navbar a {
+        display: flex;
+        float: left;
+        color: black;
+        text-align: center;
+        text-decoration: none;
+        padding: 15px 15px;
+        border-right: 3px solid black;
+        font-size: 20px;     
+  }
+  .navbar a.right{
+    float: right;
+  }
+  .navbar a:hover {
+    font-size: 22px;
+    background-color: white;
+    color: black;
+    transition: 1.5s;
+  }
+  .navbar a.active {
+    background-color: black;
+    color: white;
+  }
+  .navbar a.stubborn {
+    border-right:0px;
+    padding: 10px 10px;
+    display: flex;
+  }
+  @media screen and (max-width: 815px) {
+    .navbar{
+        display: block;
+    }
+    .navbar.open a{
+        display: block;
+    }
+    .navbar.open .nav-toggle{
+        display: block;
+    }
+    .navbar a {
+        display: none;
+    }
+    .navbar a.right{
+        display: flex;
+    }
+    button{
+        display: contents;
+        padding: 10px 10px;
+    }
+  }
+  button {
+    position: absolute;
+    border: 0px;
+    background: none;
+    cursor: pointer;
+    padding: 10px 10px;
+    display:contents;
+  }
+  img{
+    width: 140px; 
+  height: 70px;
+    border-radius: 10px 10px 10px 10px;
+  }
+  body{
+    font-family: "Shadows Into Light", monospace;
+  }
+  .content{
+    padding-top: 200px;
+    text-align: center;
+  }
+  p{
+    font-size: 25px;
+    font-family: "Candara", monospace;
+    color: black;
+    text-align: center;
+    font-weight: 450;
+  }
+  .main{
+    font-size: 50px;
+    text-align: center;
+    color: black;
+    font-family: "Syncopate", monospace;
+    font-weight: 900;
+  }
+  
+  footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 3px;
+  }
+  pre {
+    text-align: center;
+    font-family: "Candara", monospace;
+    font-size: larger;
+}
+.displayed{
+    width: 850px; 
+  height: 550px;
+    border-radius: 10px 10px 10px 10px;
+    size: auto;
+  }

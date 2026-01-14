@@ -1,0 +1,193 @@
+.navbar {
+  top: 0;
+  position: -webkit-sticky;
+  position: fixed;
+  width: 100%;
+  overflow:hidden;
+  margin: 0;
+  padding: 10px;
+  z-index: 1;
+  -webkit-backdrop-filter: blur(15px);
+  -o-backdrop-filter: blur(15px);
+  -moz-backdrop-filter: blur(15px);
+  backdrop-filter: blur(15px);
+}
+.navbar a {
+      display: flex;
+      float: left;
+      color: black;
+      text-align: center;
+      text-decoration: none;
+      padding: 15px 15px;
+      border-right: 3px solid black;
+      font-size: 20px;     
+}
+.navbar a.right{
+  float: right;
+}
+.navbar a:hover {
+  font-size: 22px;
+  background-color: white;
+  color: black;
+  transition: 1.5s;
+}
+.navbar a.active {
+  background-color: black;
+  color: white;
+}
+.navbar a.stubborn {
+  border-right:0px;
+  padding: 10px 10px;
+  display: flex;
+}
+@media screen and (max-width: 815px) {
+  .navbar{
+      display: block;
+  }
+  .navbar.open a{
+      display: block;
+  }
+  .navbar.open .nav-toggle{
+      display: block;
+  }
+  .navbar a {
+      display: none;
+  }
+  .navbar a.right{
+      display: flex;
+  }
+  button{
+      display: contents;
+      padding: 10px 10px;
+  }
+}
+button {
+  position: absolute;
+  border: 0px;
+  background: none;
+  cursor: pointer;
+  padding: 10px 10px;
+  display:contents;
+}
+img{
+  width: 140px; 
+height: 70px;
+  border-radius: 10px 10px 10px 10px;
+}
+body{
+  font-family: "Shadows Into Light", monospace;
+  background-image: url('About\ Us.png');
+  background-repeat:no-repeat;
+  background-attachment: scroll;
+  background-size:cover;
+}
+.content{
+  padding-top: 200px;
+}
+p{
+  font-size: 25px;
+  font-family: "Candara", monospace;
+  color: black;
+  text-align: center;
+  font-weight: 450;
+}
+.main{
+  font-size: 50px;
+  text-align: center;
+  color: black;
+  font-family: "Syncopate", monospace;
+  font-weight: 900;
+}
+
+footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 3px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+  }
+
+  .column {
+    width: 50%;
+    padding: 0.5em 0;
+  }
+
+  .card {
+    box-shadow: 0 0 2.4em rgba(25, 0, 58, 0.1);
+    border-radius: 0.6em;
+    color: #1f003b;
+    cursor: pointer;
+    transition: 1.5s;
+    background-color: #ffffff;
+  }
+  .card .img-container {
+    width: 8em;
+    height: 8em;
+    background-color: black;
+    padding: 0.5em;
+    border-radius: 50%;
+    margin: 0 auto 2em auto;
+  }
+  .card img {
+    background-color: #ffffff;
+    opacity: 1;
+    width: 8em;
+    height: 8em;
+    border-radius: 50%;
+    margin: 0 auto 2em auto;
+  }
+  .card h3 {
+    font-weight: 500;
+    font-size: 50px;
+  }
+  .card p {
+    font-weight: 300;
+    text-transform: uppercase;
+    margin: 0.5em 0 2em 0;
+    letter-spacing: 2px;
+  }
+  .icons {
+    width: 50%;
+    min-width: 180px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+  }
+  .card a {
+    text-decoration: none;
+    color: inherit;
+    font-size: 1.4em;
+  }
+  .card:hover {
+    background: black;
+    color: #ffffff;
+  }
+  pre {
+    text-align: center;
+    font-family: "Candara", monospace;
+    font-size: larger;
+}
+.owner-profile {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+}
+
+.owner-profile img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+}
+
+.owner-text {
+    max-width: 550px;
+}
